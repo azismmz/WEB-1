@@ -14,7 +14,14 @@
     $pekerjaan = $_POST['pekerjaan'] ?? '';
     $hobi1 = $_POST['hobi1'] ?? '';
     $hobi2 = $_POST['hobi2'] ?? '';
-    $hobi3 = $_POST['hobi3'] ?? '';
+
+    $hobi3 = $_POST['hobi3'] ? $_POST['hobi3'] : 'Tidak Ada Inputan';
+
+    // if ($_POST['hobi3']) {
+    //     $hobi3 = $_POST['hobi3'];
+    // } else {
+    //     $hobi3 = 'Tidak Ada Inputan';
+    // }
     ?>
 
     <table border="1" bgcolor="Cyan">
